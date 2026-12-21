@@ -1,0 +1,1084 @@
+{
+  "log": {
+    "disabled": false,
+    "level": "warn",
+    "timestamp": true
+  },
+  "dns": {
+    "servers": [
+      {
+        "type": "https",
+        "tag": "dns-remote",
+        "server": "8.8.8.8",
+        "detour": "✅  Select"
+      },
+      {
+        "type": "udp",
+        "tag": "dns-direct",
+        "server": "8.8.8.8"
+      }
+    ],
+    "rules": [
+      {
+        "clash_mode": "Direct",
+        "server": "dns-direct"
+      },
+      {
+        "clash_mode": "Global",
+        "server": "dns-remote"
+      }
+    ],
+    "strategy": "prefer_ipv4"
+  },
+  "inbounds": [
+    {
+      "type": "tun",
+      "tag": "tun-in",
+      "address": [
+        "172.19.0.1/28"
+      ],
+      "mtu": 9000,
+      "auto_route": true,
+      "strict_route": true,
+      "stack": "mixed"
+    },
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2334
+    },
+    {
+      "type": "socks",
+      "tag": "socks-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2333
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "✅  Select",
+      "outbounds": [
+        "Best Ping 🚀",
+        "Freenetv🪽 - 1",
+        "Freenetv🪽 - 2",
+        "Freenetv🪽 - 3",
+        "Freenetv🪽 - 4",
+        "Freenetv🪽 - 5",
+        "Freenetv🪽 - 6",
+        "Freenetv🪽 - 7",
+        "Freenetv🪽 - 8",
+        "Freenetv🪽 - 9",
+        "Freenetv🪽 - 10",
+        "Freenetv🪽 - 11",
+        "Freenetv🪽 - 12",
+        "Freenetv🪽 - 13",
+        "Freenetv🪽 - 14",
+        "Freenetv🪽 - 15",
+        "Freenetv🪽 - 16",
+        "Freenetv🪽 - 17",
+        "Freenetv🪽 - 18",
+        "Freenetv🪽 - 19",
+        "Freenetv🪽 - 20",
+        "Freenetv🪽 - 21",
+        "Freenetv🪽 - 22",
+        "Freenetv🪽 - 23",
+        "Freenetv🪽 - 24",
+        "Freenetv🪽 - 25",
+        "Freenetv🪽 - 26",
+        "Freenetv🪽 - 27",
+        "Freenetv🪽 - 28",
+        "Freenetv🪽 - 29",
+        "Freenetv🪽 - 30",
+        "Freenetv🪽 - 31",
+        "Freenetv🪽 - 32",
+        "Freenetv🪽 - 33",
+        "Freenetv🪽 - 34",
+        "Freenetv🪽 - 35",
+        "Freenetv🪽 - 36",
+        "Freenetv🪽 - 37",
+        "Freenetv🪽 - 38",
+        "Freenetv🪽 - 39",
+        "Freenetv🪽 - 40",
+        "Freenetv🪽 - 41",
+        "Freenetv🪽 - 42",
+        "Freenetv🪽 - 43",
+        "Freenetv🪽 - 44",
+        "Freenetv🪽 - 45",
+        "Freenetv🪽 - 46",
+        "Freenetv🪽 - 47",
+        "Freenetv🪽 - 48",
+        "Freenetv🪽 - 49",
+        "Freenetv🪽 - 50",
+        "Freenetv🪽 - 51",
+        "Freenetv🪽 - 52",
+        "Freenetv🪽 - 53",
+        "Freenetv🪽 - 54",
+        "Freenetv🪽 - 55",
+        "Freenetv🪽 - 56",
+        "Freenetv🪽 - 57",
+        "Freenetv🪽 - 58",
+        "Freenetv🪽 - 59",
+        "Freenetv🪽 - 60",
+        "Freenetv🪽 - 61",
+        "Freenetv🪽 - 62",
+        "Freenetv🪽 - 63",
+        "Freenetv🪽 - 64",
+        "Freenetv🪽 - 65",
+        "Freenetv🪽 - 66",
+        "Freenetv🪽 - 67",
+        "Freenetv🪽 - 68",
+        "Freenetv🪽 - 69",
+        "Freenetv🪽 - 70"
+      ],
+      "interrupt_exist_connections": false
+    },
+    {
+      "type": "urltest",
+      "tag": "Best Ping 🚀",
+      "outbounds": [
+        "Freenetv🪽 - 1",
+        "Freenetv🪽 - 2",
+        "Freenetv🪽 - 3",
+        "Freenetv🪽 - 4",
+        "Freenetv🪽 - 5",
+        "Freenetv🪽 - 6",
+        "Freenetv🪽 - 7",
+        "Freenetv🪽 - 8",
+        "Freenetv🪽 - 9",
+        "Freenetv🪽 - 10",
+        "Freenetv🪽 - 11",
+        "Freenetv🪽 - 12",
+        "Freenetv🪽 - 13",
+        "Freenetv🪽 - 14",
+        "Freenetv🪽 - 15",
+        "Freenetv🪽 - 16",
+        "Freenetv🪽 - 17",
+        "Freenetv🪽 - 18",
+        "Freenetv🪽 - 19",
+        "Freenetv🪽 - 20",
+        "Freenetv🪽 - 21",
+        "Freenetv🪽 - 22",
+        "Freenetv🪽 - 23",
+        "Freenetv🪽 - 24",
+        "Freenetv🪽 - 25",
+        "Freenetv🪽 - 26",
+        "Freenetv🪽 - 27",
+        "Freenetv🪽 - 28",
+        "Freenetv🪽 - 29",
+        "Freenetv🪽 - 30",
+        "Freenetv🪽 - 31",
+        "Freenetv🪽 - 32",
+        "Freenetv🪽 - 33",
+        "Freenetv🪽 - 34",
+        "Freenetv🪽 - 35",
+        "Freenetv🪽 - 36",
+        "Freenetv🪽 - 37",
+        "Freenetv🪽 - 38",
+        "Freenetv🪽 - 39",
+        "Freenetv🪽 - 40",
+        "Freenetv🪽 - 41",
+        "Freenetv🪽 - 42",
+        "Freenetv🪽 - 43",
+        "Freenetv🪽 - 44",
+        "Freenetv🪽 - 45",
+        "Freenetv🪽 - 46",
+        "Freenetv🪽 - 47",
+        "Freenetv🪽 - 48",
+        "Freenetv🪽 - 49",
+        "Freenetv🪽 - 50",
+        "Freenetv🪽 - 51",
+        "Freenetv🪽 - 52",
+        "Freenetv🪽 - 53",
+        "Freenetv🪽 - 54",
+        "Freenetv🪽 - 55",
+        "Freenetv🪽 - 56",
+        "Freenetv🪽 - 57",
+        "Freenetv🪽 - 58",
+        "Freenetv🪽 - 59",
+        "Freenetv🪽 - 60",
+        "Freenetv🪽 - 61",
+        "Freenetv🪽 - 62",
+        "Freenetv🪽 - 63",
+        "Freenetv🪽 - 64",
+        "Freenetv🪽 - 65",
+        "Freenetv🪽 - 66",
+        "Freenetv🪽 - 67",
+        "Freenetv🪽 - 68",
+        "Freenetv🪽 - 69",
+        "Freenetv🪽 - 70"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "30s",
+      "interrupt_exist_connections": false
+    },
+    {
+      "type": "direct",
+      "tag": "direct",
+      "domain_resolver": "dns-direct"
+    },
+    {
+      "tag": "Freenetv🪽 - 1",
+      "type": "shadowsocks",
+      "server": "3.75.249.14",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "tag": "Freenetv🪽 - 2",
+      "type": "vless",
+      "server": "217.216.246.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 3",
+      "type": "shadowsocks",
+      "server": "158.173.197.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 4",
+      "type": "shadowsocks",
+      "server": "79.127.184.118",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 5",
+      "type": "vless",
+      "server": "185.164.175.134",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 6",
+      "type": "vless",
+      "server": "gormesabzi.jafarghasemiturkk.ir",
+      "server_port": 8080,
+      "uuid": "1ea86880-a42a-4aa5-a8c7-7365596ce932",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "beta.www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "domain_resolver": "dns-direct"
+    },
+    {
+      "tag": "Freenetv🪽 - 7",
+      "type": "shadowsocks",
+      "server": "95.155.131.171",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 8",
+      "type": "vless",
+      "server": "91.98.98.152",
+      "server_port": 443,
+      "uuid": "e3861ee2-1512-496c-bd5f-c49ca2608776",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.asus.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 9",
+      "type": "shadowsocks",
+      "server": "79.127.184.90",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 10",
+      "type": "shadowsocks",
+      "server": "178.92.58.27",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 11",
+      "type": "shadowsocks",
+      "server": "3.76.248.46",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "tag": "Freenetv🪽 - 12",
+      "type": "shadowsocks",
+      "server": "217.217.212.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 13",
+      "type": "shadowsocks",
+      "server": "18.196.171.232",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "tag": "Freenetv🪽 - 14",
+      "type": "shadowsocks",
+      "server": "31.77.117.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 15",
+      "type": "vless",
+      "server": "188.191.111.27",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 16",
+      "type": "shadowsocks",
+      "server": "108.129.170.145",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "wZz7goSzOWaLvfTMtXcfkCmsXpRJA60yl6Reo8UzKMo="
+    },
+    {
+      "tag": "Freenetv🪽 - 17",
+      "type": "shadowsocks",
+      "server": "79.127.184.104",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 18",
+      "type": "shadowsocks",
+      "server": "89.222.112.210",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 19",
+      "type": "vless",
+      "server": "176.117.107.117",
+      "server_port": 51737,
+      "uuid": "-----------BanV2ray----------",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 20",
+      "type": "shadowsocks",
+      "server": "185.164.175.81",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 21",
+      "type": "shadowsocks",
+      "server": "188.191.111.49",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 22",
+      "type": "vless",
+      "server": "193.148.253.75",
+      "server_port": 443,
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "tls": {
+        "enabled": true,
+        "server_name": "f0d7aft.nl13.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 23",
+      "type": "shadowsocks",
+      "server": "54.195.167.96",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "v97Hz5ediHp2BrJcq5Vknn10Xw6w/Lz/q7xQ3+/mCj8="
+    },
+    {
+      "tag": "Freenetv🪽 - 24",
+      "type": "shadowsocks",
+      "server": "52.50.10.40",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "i7/u16yN+pketXIC8pnutCkMp7KT/ZNhXv3njQUu9xM="
+    },
+    {
+      "tag": "Freenetv🪽 - 25",
+      "type": "shadowsocks",
+      "server": "89.222.112.193",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 26",
+      "type": "vless",
+      "server": "217.216.242.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 27",
+      "type": "vless",
+      "server": "144.31.171.20",
+      "server_port": 443,
+      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.omgcloud.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 28",
+      "type": "shadowsocks",
+      "server": "79.127.184.75",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 29",
+      "type": "shadowsocks",
+      "server": "52.50.111.244",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "4rCXw3bQb7Ikxo3062sKNjvExNF3qtC7IZzDqoLg0F8="
+    },
+    {
+      "tag": "Freenetv🪽 - 30",
+      "type": "shadowsocks",
+      "server": "5.253.176.70",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 31",
+      "type": "vless",
+      "server": "fn1-soratotes.velnux.ir",
+      "server_port": 443,
+      "uuid": "76603821-674f-4381-9cac-6c1d69d01d76",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "tgju.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "domain_resolver": "dns-direct"
+    },
+    {
+      "tag": "Freenetv🪽 - 32",
+      "type": "vless",
+      "server": "87.229.35.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 33",
+      "type": "vless",
+      "server": "144.31.171.12",
+      "server_port": 443,
+      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.omgcloud.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 34",
+      "type": "shadowsocks",
+      "server": "149.102.239.195",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 35",
+      "type": "shadowsocks",
+      "server": "3.250.41.2",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "bd5OwiUVtzDEjKg67z+PL2g/tz8kZlV7/PugydbKuEA="
+    },
+    {
+      "tag": "Freenetv🪽 - 36",
+      "type": "vless",
+      "server": "144.31.171.20",
+      "server_port": 443,
+      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.omgcloud.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 37",
+      "type": "vless",
+      "server": "144.31.171.12",
+      "server_port": 443,
+      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.omgcloud.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 38",
+      "type": "shadowsocks",
+      "server": "18.203.221.205",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Z8yy3mrTNggga+EFt6YONkom0phLrgz3AO5EYBilQI8="
+    },
+    {
+      "tag": "Freenetv🪽 - 39",
+      "type": "vless",
+      "server": "144.31.171.12",
+      "server_port": 443,
+      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.omgcloud.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 40",
+      "type": "vless",
+      "server": "31.172.71.141",
+      "server_port": 443,
+      "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "anytype.io",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 41",
+      "type": "shadowsocks",
+      "server": "20.238.68.98",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "JAtY5Wbs6LywMFwH"
+    },
+    {
+      "tag": "Freenetv🪽 - 42",
+      "type": "vless",
+      "server": "31.76.19.245",
+      "server_port": 24445,
+      "uuid": "64f59576-d568-4ef5-a041-83aad7f48f99",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 43",
+      "type": "shadowsocks",
+      "server": "108.130.79.57",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "rPBgvCBh5LO8ZFVcKNiHO/BMzJWxSdbbX0EGIT/b+qs="
+    },
+    {
+      "tag": "Freenetv🪽 - 44",
+      "type": "vless",
+      "server": "static.237.152.62.46.clients.your-server.de",
+      "server_port": 8009,
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+      "tls": {
+        "enabled": true,
+        "server_name": "hy.cksurge.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "domain_resolver": "dns-direct"
+    },
+    {
+      "tag": "Freenetv🪽 - 45",
+      "type": "vless",
+      "server": "moadab-bash-lashi.dunnexa.ir",
+      "server_port": 2096,
+      "uuid": "76603821-674f-4381-9cac-6c1d69d01d76",
+      "tls": {
+        "enabled": true,
+        "server_name": "pdjg2-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "pdjg2-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir"
+        }
+      },
+      "domain_resolver": "dns-direct"
+    },
+    {
+      "tag": "Freenetv🪽 - 46",
+      "type": "shadowsocks",
+      "server": "149.40.57.133",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 47",
+      "type": "shadowsocks",
+      "server": "67.220.73.178",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 48",
+      "type": "shadowsocks",
+      "server": "149.40.57.135",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 49",
+      "type": "vless",
+      "server": "173.232.182.34",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 50",
+      "type": "vless",
+      "server": "121.127.34.133",
+      "server_port": 443,
+      "uuid": "4b0f681b-16c7-449e-a9f3-e2fda6690633",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "addons.mozilla.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 51",
+      "type": "vless",
+      "server": "harfinamonde-ew22-qw.takrofast.ir",
+      "server_port": 2096,
+      "uuid": "76603821-674f-4381-9cac-6c1d69d01d76",
+      "tls": {
+        "enabled": true,
+        "server_name": "pdjg1-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "pdjg1-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir"
+        }
+      },
+      "domain_resolver": "dns-direct"
+    },
+    {
+      "tag": "Freenetv🪽 - 52",
+      "type": "shadowsocks",
+      "server": "34.243.61.14",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "fm8CL5jyZM9rt9PW1BLZjVQUvhtm5fZo0v9bFn4EYwg="
+    },
+    {
+      "tag": "Freenetv🪽 - 53",
+      "type": "vless",
+      "server": "173.249.164.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 54",
+      "type": "shadowsocks",
+      "server": "176.116.34.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 55",
+      "type": "shadowsocks",
+      "server": "149.88.106.74",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "Freenetv🪽 - 56",
+      "type": "shadowsocks",
+      "server": "54.39.96.233",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "gpw3chbi1bquce0s"
+    },
+    {
+      "tag": "Freenetv🪽 - 57",
+      "type": "shadowsocks",
+      "server": "3.251.77.113",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "29CmT2JQNXkY5h6dQ9tAVatqD5CXLL68RxpislUycv8="
+    },
+    {
+      "tag": "Freenetv🪽 - 58",
+      "type": "shadowsocks",
+      "server": "3.250.78.235",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0COL6OP/TQ4tD6c/hmrbec7Q61gODOEq6QnW9mrgSK4="
+    },
+    {
+      "tag": "Freenetv🪽 - 59",
+      "type": "shadowsocks",
+      "server": "34.250.56.198",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "j7Di48WGyRsTcyKs5VMtRYggFG8IF5Y4uE7IRo+Ko/A="
+    },
+    {
+      "tag": "Freenetv🪽 - 60",
+      "type": "vless",
+      "server": "tajomk.co.uk",
+      "server_port": 2083,
+      "uuid": "b56a7590-d6fc-461f-8bbf-bbaa02e33747",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "tajomk.co.uk",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "domain_resolver": "dns-direct"
+    },
+    {
+      "tag": "Freenetv🪽 - 61",
+      "type": "trojan",
+      "server": "46.8.227.22",
+      "server_port": 443,
+      "password": "qpx5fc1v6bb0xo83",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Freenetv🪽 - 62",
+      "type": "vless",
+      "server": "toolymusic.pcsfolder.ir",
+      "server_port": 54801,
+      "uuid": "93c9d2a7-b277-15b7-f7b5-2f7bd4671fba",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.telewebion.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "domain_resolver": "dns-direct"
+    },
+    {
+      "tag": "Freenetv🪽 - 63",
+      "type": "shadowsocks",
+      "server": "18.130.66.14",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+    },
+    {
+      "tag": "Freenetv🪽 - 64",
+      "type": "shadowsocks",
+      "server": "34.244.216.184",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "/a6Ny8zxe+CtwhgBEoK7dSgmLP2+cHaJWflR/lo/Lgs="
+    },
+    {
+      "tag": "Freenetv🪽 - 65",
+      "type": "shadowsocks",
+      "server": "57.129.138.142",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "3trhawxytex6gj93"
+    },
+    {
+      "tag": "Freenetv🪽 - 66",
+      "type": "shadowsocks",
+      "server": "3.251.67.135",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "W8kjzr5KlAMRyhNr7ouqoSucPGu/vqHzLupN0alb0H4="
+    },
+    {
+      "tag": "Freenetv🪽 - 67",
+      "type": "vless",
+      "server": "voucherportal.cleanfoodshop.org",
+      "server_port": 443,
+      "uuid": "adbd32cd-5086-413b-bb93-66b01ac33f7c",
+      "tls": {
+        "enabled": true,
+        "server_name": "voucherportal.cleanfoodshop.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/media/ws/"
+      },
+      "domain_resolver": "dns-direct"
+    },
+    {
+      "tag": "Freenetv🪽 - 68",
+      "type": "shadowsocks",
+      "server": "3.250.10.240",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "mb6KeGSEgVq/rwEX4CtjrWELOepdsgBojZyWwQ+P+hM="
+    },
+    {
+      "tag": "Freenetv🪽 - 69",
+      "type": "shadowsocks",
+      "server": "34.254.181.47",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "hybBW4Fw1GRThdekWTD3aPrrgno41Ivj6k+cjQTy8aA="
+    },
+    {
+      "tag": "Freenetv🪽 - 70",
+      "type": "shadowsocks",
+      "server": "34.247.67.35",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "6YSUXkR17cOCbPeVMrgK6Pe6dC47fMdnRUyqhg4V5FM="
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_cidr": "172.19.0.2",
+        "action": "hijack-dns"
+      },
+      {
+        "clash_mode": "Direct",
+        "outbound": "direct"
+      },
+      {
+        "clash_mode": "Global",
+        "outbound": "✅  Select"
+      },
+      {
+        "action": "sniff"
+      },
+      {
+        "protocol": "dns",
+        "action": "hijack-dns"
+      },
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      },
+      {
+        "network": "udp",
+        "action": "reject"
+      }
+    ],
+    "auto_detect_interface": true,
+    "final": "✅  Select"
+  },
+  "ntp": {
+    "enabled": true,
+    "server": "time.cloudflare.com",
+    "server_port": 123,
+    "domain_resolver": "dns-direct",
+    "interval": "30m",
+    "write_to_system": false
+  },
+  "experimental": {
+    "cache_file": {
+      "enabled": true,
+      "store_fakeip": true
+    },
+    "clash_api": {
+      "external_controller": "127.0.0.1:9090",
+      "external_ui": "ui",
+      "default_mode": "Rule",
+      "external_ui_download_url": "https://github.com/MetaCubeX/metacubexd/archive/refs/heads/gh-pages.zip",
+      "external_ui_download_detour": "direct"
+    }
+  }
+}
